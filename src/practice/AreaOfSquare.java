@@ -7,11 +7,11 @@ public class AreaOfSquare {
 
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("Enter the side of square: ");
+        System.out.println("Enter the Side of Square: ");
         float side = sc.nextFloat();
 
         float area = (side * side);
-        System.out.print("The area of square:" + area);
+        System.out.print("The Area of Square:" + area);
 
 
     }
